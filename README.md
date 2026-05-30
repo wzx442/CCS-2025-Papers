@@ -8,8 +8,7 @@
 
 ---
 
-<details>
-<summary>Table of Contents & Project Info (click to expand)</summary>
+
 
 ## Table of Contents
 
@@ -27,6 +26,8 @@
 - [Usability, Blockchain and Machine Learning (3)](#usability,-blockchain-and-machine-learning)
 
 ---
+<details>
+<summary>CCS 2025 Paper Scraper & Classifier (click to expand)</summary>
 
 ## CCS 2025 Paper Scraper & Classifier
 
