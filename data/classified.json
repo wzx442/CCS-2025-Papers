@@ -1,0 +1,952 @@
+{
+  "classifications": {
+    "3719027.3744872": {
+      "sub_area": "LLM-based CAPTCHA Solving"
+    },
+    "3719027.3765063": {
+      "sub_area": "LLM Bot Compliance Measurement"
+    },
+    "3719027.3744871": {
+      "sub_area": "LLM for JavaScript Deobfuscation"
+    },
+    "3719027.3765179": {
+      "sub_area": "Security Training Measurement"
+    },
+    "3719027.3765183": {
+      "sub_area": "iOS Dynamic Analysis"
+    },
+    "3719027.3765184": {
+      "sub_area": "Cybersecurity Regulation Measurement"
+    },
+    "3719027.3765191": {
+      "sub_area": "Web Deception Detection"
+    },
+    "3719027.3744816": {
+      "sub_area": "Maritime Security Awareness"
+    },
+    "3719027.3744855": {
+      "sub_area": "LLM for Capture-the-Flag"
+    },
+    "3719027.3744869": {
+      "sub_area": "Phishing Domain Registration Analysis"
+    },
+    "3719027.3744880": {
+      "sub_area": "Manufacturing Cybersecurity Awareness"
+    },
+    "3719027.3744881": {
+      "sub_area": "Side-Channel Patch Analysis"
+    },
+    "3719027.3765026": {
+      "sub_area": "Threat Intelligence Impact Measurement"
+    },
+    "3719027.3765210": {
+      "sub_area": "Vulnerability Scoring Systems"
+    },
+    "3719027.3765211": {
+      "sub_area": "Federated Learning Security"
+    },
+    "3719027.3765214": {
+      "sub_area": "Children's Online Safety"
+    },
+    "3719027.3765221": {
+      "sub_area": "Privacy Perceptions in Social Networks"
+    },
+    "3719027.3765030": {
+      "sub_area": "Scam Discussion Analysis"
+    },
+    "3719027.3765033": {
+      "sub_area": "Mobile App Secret Detection"
+    },
+    "3719027.3765039": {
+      "sub_area": "Embedded System Security Challenges"
+    },
+    "3719027.3765040": {
+      "sub_area": "Decompilation Usability"
+    },
+    "3719027.3765055": {
+      "sub_area": "Fuzzing Tool Usability"
+    },
+    "3719027.3765065": {
+      "sub_area": "Secret Management Tool Usability"
+    },
+    "3719027.3765071": {
+      "sub_area": "Security Research Ethics"
+    },
+    "3719027.3765072": {
+      "sub_area": "Bank Privacy Policy Analysis"
+    },
+    "3719027.3765081": {
+      "sub_area": "Password Management for BLV Users"
+    },
+    "3719027.3765085": {
+      "sub_area": "APT Longitudinal Analysis"
+    },
+    "3719027.3765088": {
+      "sub_area": "Image Safety Classification Benchmark"
+    },
+    "3719027.3765091": {
+      "sub_area": "Differential Privacy for Synthetic Data"
+    },
+    "3719027.3765101": {
+      "sub_area": "Digital Safety for Children with ID"
+    },
+    "3719027.3765102": {
+      "sub_area": "VR Firmware Security"
+    },
+    "3719027.3765147": {
+      "sub_area": "Usable Account Security"
+    },
+    "3719027.3765162": {
+      "sub_area": "Honey Vault Design"
+    },
+    "3719027.3765164": {
+      "sub_area": "Phishing Susceptibility"
+    },
+    "3719027.3765168": {
+      "sub_area": "LLM Safety Benchmark"
+    },
+    "3719027.3765148": {
+      "sub_area": "Hardware Side-Channel Analysis"
+    },
+    "3719027.3765156": {
+      "sub_area": "WebAssembly Information Flow"
+    },
+    "3719027.3765116": {
+      "sub_area": "Constant-Time Implementation"
+    },
+    "3719027.3765218": {
+      "sub_area": "Post-Quantum Cryptography Verification"
+    },
+    "3719027.3744801": {
+      "sub_area": "Authenticated Data Structures"
+    },
+    "3719027.3744814": {
+      "sub_area": "Cryptographic Proof Integration"
+    },
+    "3719027.3744865": {
+      "sub_area": "Protocol Security Analysis"
+    },
+    "3719027.3765043": {
+      "sub_area": "Differential Privacy Verification"
+    },
+    "3719027.3765068": {
+      "sub_area": "FHE Correctness Verification"
+    },
+    "3719027.3765104": {
+      "sub_area": "Router Protocol Verification"
+    },
+    "3719027.3765115": {
+      "sub_area": "ZK Rollup Formal Verification"
+    },
+    "3719027.3765213": {
+      "sub_area": "Cryptographic Protocol Verification"
+    },
+    "3719027.3765120": {
+      "sub_area": "Verified Binary Parsing"
+    },
+    "3719027.3765131": {
+      "sub_area": "Security Protocol Verification"
+    },
+    "3719027.3765137": {
+      "sub_area": "Privacy-Preserving Runtime Verification"
+    },
+    "3719027.3765138": {
+      "sub_area": "Concurrent Information Flow Security"
+    },
+    "3719027.3765135": {
+      "sub_area": "Data Loss Prevention Storage"
+    },
+    "3719027.3765142": {
+      "sub_area": "Rust Fuzzing"
+    },
+    "3719027.3765144": {
+      "sub_area": "DNN Binary Hardening"
+    },
+    "3719027.3765152": {
+      "sub_area": "Kernel Exploitation Techniques"
+    },
+    "3719027.3744790": {
+      "sub_area": "Compiler Fuzzing"
+    },
+    "3719027.3744791": {
+      "sub_area": "ZK Pipeline Fuzzing"
+    },
+    "3719027.3744807": {
+      "sub_area": "Document Parsing Fuzzing"
+    },
+    "3719027.3744811": {
+      "sub_area": "Kernel Fuzzing"
+    },
+    "3719027.3744826": {
+      "sub_area": "Routing Protocol Validation"
+    },
+    "3719027.3744828": {
+      "sub_area": "Learning-based Disassembly"
+    },
+    "3719027.3744838": {
+      "sub_area": "Kernel Driver Fuzzing"
+    },
+    "3719027.3744841": {
+      "sub_area": "Linux Kernel Exploitation"
+    },
+    "3719027.3744849": {
+      "sub_area": "Memory Tagging Extension Security"
+    },
+    "3719027.3744858": {
+      "sub_area": "Android App Fuzzing"
+    },
+    "3719027.3744861": {
+      "sub_area": "Rust Security Hardware Capabilities"
+    },
+    "3719027.3765222": {
+      "sub_area": "LLM-driven Fuzzing Harness Generation"
+    },
+    "3719027.3765157": {
+      "sub_area": "Packer Detection using ML"
+    },
+    "3719027.3765169": {
+      "sub_area": "Data-Oblivious Computation"
+    },
+    "3719027.3765180": {
+      "sub_area": "Windows RPC/ALPC Fuzzing"
+    },
+    "3719027.3765189": {
+      "sub_area": "Scriptless Email Attacks"
+    },
+    "3719027.3765024": {
+      "sub_area": "Tamper-Evident Audit Logging"
+    },
+    "3719027.3765027": {
+      "sub_area": "Software Fault Isolation Analysis"
+    },
+    "3719027.3765029": {
+      "sub_area": "Confidential GPU Collaborative Training"
+    },
+    "3719027.3765031": {
+      "sub_area": "Java Deserialization Vulnerabilities"
+    },
+    "3719027.3765034": {
+      "sub_area": "Android IPC Security"
+    },
+    "3719027.3765036": {
+      "sub_area": "GPU Driver Deprivileging"
+    },
+    "3719027.3765037": {
+      "sub_area": "Secure Deserialization"
+    },
+    "3719027.3765049": {
+      "sub_area": "LLM Code Generation Security"
+    },
+    "3719027.3765059": {
+      "sub_area": "Tag-based Memory Sanitization"
+    },
+    "3719027.3765089": {
+      "sub_area": "Function Signature Recovery"
+    },
+    "3719027.3765106": {
+      "sub_area": "Kubernetes Access Control"
+    },
+    "3719027.3765111": {
+      "sub_area": "Kernel-level Isolation"
+    },
+    "3719027.3765200": {
+      "sub_area": "Dynamic Embedded Patching"
+    },
+    "3719027.3765205": {
+      "sub_area": "macOS Sandbox Security"
+    },
+    "3719027.3765212": {
+      "sub_area": "Intel TDX Symbolic Analysis"
+    },
+    "3719027.3765217": {
+      "sub_area": "Windows File System Security"
+    },
+    "3719027.3765121": {
+      "sub_area": "Confidential Computing I/O"
+    },
+    "3719027.3765123": {
+      "sub_area": "ACPI Firmware Attacks"
+    },
+    "3719027.3765125": {
+      "sub_area": "Embedded Network Stack Fuzzing"
+    },
+    "3719027.3765126": {
+      "sub_area": "Race Condition Detection"
+    },
+    "3719027.3765128": {
+      "sub_area": "Trusted Execution Environments"
+    },
+    "3719027.3765134": {
+      "sub_area": "Binary Deobfuscation"
+    },
+    "3719027.3765206": {
+      "sub_area": "5G Network Security"
+    },
+    "3719027.3765208": {
+      "sub_area": "SSH Protocol Security"
+    },
+    "3719027.3765219": {
+      "sub_area": "APT Detection and Analysis"
+    },
+    "3719027.3765230": {
+      "sub_area": "LTE Network Security"
+    },
+    "3719027.3744795": {
+      "sub_area": "Website Fingerprinting Attack"
+    },
+    "3719027.3744800": {
+      "sub_area": "DDoS Detection"
+    },
+    "3719027.3744819": {
+      "sub_area": "Path Validation"
+    },
+    "3719027.3744832": {
+      "sub_area": "DNS Cache Poisoning"
+    },
+    "3719027.3744844": {
+      "sub_area": "5G Authentication Protocol"
+    },
+    "3719027.3744847": {
+      "sub_area": "Smart Home Vulnerability Discovery"
+    },
+    "3719027.3765096": {
+      "sub_area": "DNS Reflective Amplification"
+    },
+    "3719027.3765143": {
+      "sub_area": "ML-based Traffic Detection"
+    },
+    "3719027.3765145": {
+      "sub_area": "Deep Packet Inspection Fingerprinting"
+    },
+    "3719027.3765198": {
+      "sub_area": "GEO Satellite Traffic Analysis"
+    },
+    "3719027.3744853": {
+      "sub_area": "RPKI Route Legitimacy Assessment"
+    },
+    "3719027.3744878": {
+      "sub_area": "Cross-Layer DoS Vulnerability"
+    },
+    "3719027.3744888": {
+      "sub_area": "PMTUD TCP Hijacking Attacks"
+    },
+    "3719027.3765046": {
+      "sub_area": "Programmable DDoS Defense"
+    },
+    "3719027.3765053": {
+      "sub_area": "Scanner Organization Attribution"
+    },
+    "3719027.3765079": {
+      "sub_area": "SSH Client Key Security"
+    },
+    "3719027.3765232": {
+      "sub_area": "Secure Graph Neural Network Inference"
+    },
+    "3719027.3765151": {
+      "sub_area": "Differentially Private Deep Learning"
+    },
+    "3719027.3765160": {
+      "sub_area": "Zero-Knowledge Split Learning"
+    },
+    "3719027.3765161": {
+      "sub_area": "RAG Code Generation Attacks"
+    },
+    "3719027.3744787": {
+      "sub_area": "Split Learning Unlearning"
+    },
+    "3719027.3744788": {
+      "sub_area": "Provenance Graph APT Detection"
+    },
+    "3719027.3744792": {
+      "sub_area": "Android Malware Drift Adaptation"
+    },
+    "3719027.3744793": {
+      "sub_area": "Machine Unlearning"
+    },
+    "3719027.3744798": {
+      "sub_area": "TEE for Model Protection"
+    },
+    "3719027.3744802": {
+      "sub_area": "Backdoor Detection"
+    },
+    "3719027.3744804": {
+      "sub_area": "Network Traffic Analysis"
+    },
+    "3719027.3744805": {
+      "sub_area": "Federated Adversarial Training"
+    },
+    "3719027.3744809": {
+      "sub_area": "Document Tampering Localization"
+    },
+    "3719027.3744813": {
+      "sub_area": "LLM Watermarking"
+    },
+    "3719027.3744818": {
+      "sub_area": "Membership Inference Attacks"
+    },
+    "3719027.3744820": {
+      "sub_area": "LLM Privacy Attack"
+    },
+    "3719027.3765173": {
+      "sub_area": "GNN Privacy"
+    },
+    "3719027.3765174": {
+      "sub_area": "Side-Channel Attacks on LLMs"
+    },
+    "3719027.3765175": {
+      "sub_area": "AIGC Watermarking"
+    },
+    "3719027.3765185": {
+      "sub_area": "Poisoning Attacks on SuperNets"
+    },
+    "3719027.3744827": {
+      "sub_area": "Machine Unlearning"
+    },
+    "3719027.3744835": {
+      "sub_area": "LLM Safety for Text-to-Image"
+    },
+    "3719027.3744836": {
+      "sub_area": "LLM Prompt Injection Defense"
+    },
+    "3719027.3744845": {
+      "sub_area": "Poisoning Attacks on Text-to-Image"
+    },
+    "3719027.3744846": {
+      "sub_area": "Backdoor Stealthiness"
+    },
+    "3719027.3744851": {
+      "sub_area": "Byzantine Robust Aggregation"
+    },
+    "3719027.3744856": {
+      "sub_area": "LLM Data Extraction"
+    },
+    "3719027.3744859": {
+      "sub_area": "Transferable Adversarial Attacks"
+    },
+    "3719027.3744867": {
+      "sub_area": "Anti-Facial Recognition"
+    },
+    "3719027.3744868": {
+      "sub_area": "Integrity Threat Detection"
+    },
+    "3719027.3744882": {
+      "sub_area": "Adversarial Attacks on Voting"
+    },
+    "3719027.3744883": {
+      "sub_area": "Federated Learning Backdoor Defense"
+    },
+    "3719027.3765060": {
+      "sub_area": "XR User Authentication"
+    },
+    "3719027.3765064": {
+      "sub_area": "LLM Agent Security"
+    },
+    "3719027.3765070": {
+      "sub_area": "ML Artifact Authentication"
+    },
+    "3719027.3765073": {
+      "sub_area": "Encrypted Traffic Classification"
+    },
+    "3719027.3765076": {
+      "sub_area": "Adversarial Attacks on Weather Models"
+    },
+    "3719027.3765090": {
+      "sub_area": "Secure Multi-Party Computation for ML"
+    },
+    "3719027.3765196": {
+      "sub_area": "LLM Security: Prompt Injection"
+    },
+    "3719027.3765197": {
+      "sub_area": "AI for Security: Malware Detection"
+    },
+    "3719027.3765223": {
+      "sub_area": "LLM Security: Dataset Copyright Protection"
+    },
+    "3719027.3765228": {
+      "sub_area": "Privacy-Preserving ML: Secure Inference"
+    },
+    "3719027.3765022": {
+      "sub_area": "Privacy-Preserving ML: Homomorphic Encryption"
+    },
+    "3719027.3765023": {
+      "sub_area": "LLM Security: Adversarial Attacks"
+    },
+    "3719027.3765028": {
+      "sub_area": "Privacy-Preserving ML: Secure MPC"
+    },
+    "3719027.3765045": {
+      "sub_area": "Differential Privacy: Image Synthesis"
+    },
+    "3719027.3765052": {
+      "sub_area": "AI for Security: Model Auditing"
+    },
+    "3719027.3765057": {
+      "sub_area": "AI for Security: Neural Network Repair"
+    },
+    "3719027.3765095": {
+      "sub_area": "LLM Security: Retrieval-Augmented Generation"
+    },
+    "3719027.3765107": {
+      "sub_area": "Privacy-Preserving ML: Configuration Attacks"
+    },
+    "3719027.3765118": {
+      "sub_area": "Adversarial Machine Learning: Evasion Attacks"
+    },
+    "3719027.3765122": {
+      "sub_area": "LLM Security: Data Poisoning"
+    },
+    "3719027.3765124": {
+      "sub_area": "LLM Prompt Leakage"
+    },
+    "3719027.3765140": {
+      "sub_area": "Model Robustness Certification"
+    },
+    "3719027.3765186": {
+      "sub_area": "Anonymous Communication"
+    },
+    "3719027.3765190": {
+      "sub_area": "Private Approximate Nearest Neighbor Search"
+    },
+    "3719027.3765192": {
+      "sub_area": "Threshold ECDSA"
+    },
+    "3719027.3765194": {
+      "sub_area": "Secure Matrix Computation"
+    },
+    "3719027.3744796": {
+      "sub_area": "Accountable Voting"
+    },
+    "3719027.3744806": {
+      "sub_area": "Anonymous Signatures"
+    },
+    "3719027.3744808": {
+      "sub_area": "Homomorphic Encryption"
+    },
+    "3719027.3744810": {
+      "sub_area": "Quadratic Voting"
+    },
+    "3719027.3744815": {
+      "sub_area": "Encrypted Git Services"
+    },
+    "3719027.3744824": {
+      "sub_area": "Secure Graph Processing"
+    },
+    "3719027.3765054": {
+      "sub_area": "Oblivious Pseudorandom Function"
+    },
+    "3719027.3765056": {
+      "sub_area": "Zero-Knowledge AI Inference"
+    },
+    "3719027.3765078": {
+      "sub_area": "Homomorphic Permutation"
+    },
+    "3719027.3765080": {
+      "sub_area": "Fully Homomorphic Encryption"
+    },
+    "3719027.3765083": {
+      "sub_area": "Fully Homomorphic Encryption"
+    },
+    "3719027.3765097": {
+      "sub_area": "Verifiable Computation"
+    },
+    "3719027.3765149": {
+      "sub_area": "Data Structure Security"
+    },
+    "3719027.3765153": {
+      "sub_area": "Private Information Retrieval"
+    },
+    "3719027.3765155": {
+      "sub_area": "Password-Authenticated Key Exchange"
+    },
+    "3719027.3744862": {
+      "sub_area": "Zero-Knowledge Proofs"
+    },
+    "3719027.3765163": {
+      "sub_area": "Anonymous Credentials"
+    },
+    "3719027.3765165": {
+      "sub_area": "Post-Quantum Cryptography"
+    },
+    "3719027.3765038": {
+      "sub_area": "Searchable Encryption"
+    },
+    "3719027.3765099": {
+      "sub_area": "Threshold Cryptography"
+    },
+    "3719027.3765108": {
+      "sub_area": "Private Set Union"
+    },
+    "3719027.3765114": {
+      "sub_area": "Secure Multi-Party Computation"
+    },
+    "3719027.3765127": {
+      "sub_area": "Secret Sharing"
+    },
+    "3719027.3765130": {
+      "sub_area": "Post-Quantum Cryptography"
+    },
+    "3719027.3765203": {
+      "sub_area": "Private Set Intersection"
+    },
+    "3719027.3765216": {
+      "sub_area": "Secure Aggregation for Federated Learning"
+    },
+    "3719027.3765224": {
+      "sub_area": "Authenticated Encryption"
+    },
+    "3719027.3765225": {
+      "sub_area": "Oblivious Transfer Extension"
+    },
+    "3719027.3744864": {
+      "sub_area": "Secure Messaging"
+    },
+    "3719027.3744866": {
+      "sub_area": "Secure MPC for ML Training"
+    },
+    "3719027.3744870": {
+      "sub_area": "Cryptanalysis of Deduplication"
+    },
+    "3719027.3744873": {
+      "sub_area": "Homomorphic Encryption"
+    },
+    "3719027.3744876": {
+      "sub_area": "Threshold Encryption"
+    },
+    "3719027.3744884": {
+      "sub_area": "Threshold FHE"
+    },
+    "3719027.3765166": {
+      "sub_area": "Secure Multi-Party Computation"
+    },
+    "3719027.3765170": {
+      "sub_area": "Homomorphic Encryption Security"
+    },
+    "3719027.3765172": {
+      "sub_area": "Anonymous Authentication"
+    },
+    "3719027.3765176": {
+      "sub_area": "Threshold Signatures"
+    },
+    "3719027.3765177": {
+      "sub_area": "Homomorphic Encryption"
+    },
+    "3719027.3765181": {
+      "sub_area": "Homomorphic Encryption Bootstrapping"
+    },
+    "3719027.3765098": {
+      "sub_area": "Biometric Key Derivation"
+    },
+    "3719027.3744886": {
+      "sub_area": "Biometric Authentication"
+    },
+    "3719027.3744887": {
+      "sub_area": "Vector Oblivious Linear Evaluation"
+    },
+    "3719027.3765025": {
+      "sub_area": "FHE Sparse Matrix Computation"
+    },
+    "3719027.3765041": {
+      "sub_area": "Secure Multiparty Computation with Identifiable Abort"
+    },
+    "3719027.3765050": {
+      "sub_area": "Secure Two-Party Graph Analysis"
+    },
+    "3719027.3765226": {
+      "sub_area": "Verifiable Computation on Encrypted Data"
+    },
+    "3719027.3765229": {
+      "sub_area": "Zero-Knowledge Proofs for Multiparty Homomorphic Encryption"
+    },
+    "3719027.3765231": {
+      "sub_area": "Ciphertext Sanitization for Oblivious Computation"
+    },
+    "3719027.3765234": {
+      "sub_area": "Multi-Party Private Set Operations"
+    },
+    "3719027.3744831": {
+      "sub_area": "Garbled Private Information Retrieval"
+    },
+    "3719027.3744834": {
+      "sub_area": "Secure Multi-Party Computation for Differential Privacy"
+    },
+    "3719027.3744854": {
+      "sub_area": "Post-Quantum Threshold Ring Signatures"
+    },
+    "3719027.3744857": {
+      "sub_area": "Fuzzy Private Set Intersection"
+    },
+    "3719027.3765159": {
+      "sub_area": "Oblivious RAM"
+    },
+    "3719027.3744863": {
+      "sub_area": "Hybrid Key Encapsulation"
+    },
+    "3719027.3744789": {
+      "sub_area": "Local Differential Privacy"
+    },
+    "3719027.3744794": {
+      "sub_area": "Membership Inference"
+    },
+    "3719027.3744797": {
+      "sub_area": "Anonymous Signatures"
+    },
+    "3719027.3744799": {
+      "sub_area": "DP Accuracy Metrics"
+    },
+    "3719027.3744803": {
+      "sub_area": "Anonymous Communication"
+    },
+    "3719027.3744812": {
+      "sub_area": "Zero-Knowledge Proofs for Secure Aggregation"
+    },
+    "3719027.3744821": {
+      "sub_area": "LDP Poisoning Attacks"
+    },
+    "3719027.3744839": {
+      "sub_area": "LDP Poisoning Defenses"
+    },
+    "3719027.3744840": {
+      "sub_area": "LLM Membership Inference"
+    },
+    "3719027.3744848": {
+      "sub_area": "Web Tracking Privacy"
+    },
+    "3719027.3744877": {
+      "sub_area": "Mobile Device Fingerprinting"
+    },
+    "3719027.3765042": {
+      "sub_area": "Metric Differential Privacy"
+    },
+    "3719027.3765044": {
+      "sub_area": "Differentially Private Federated Learning"
+    },
+    "3719027.3765047": {
+      "sub_area": "Shuffle DP Subgraph Counting"
+    },
+    "3719027.3765048": {
+      "sub_area": "Heterogeneous Differential Privacy"
+    },
+    "3719027.3765062": {
+      "sub_area": "Beamforming Identity Inference"
+    },
+    "3719027.3765067": {
+      "sub_area": "Tabular Data Synthesis Evaluation"
+    },
+    "3719027.3765075": {
+      "sub_area": "DSSE Passive Attacks"
+    },
+    "3719027.3765146": {
+      "sub_area": "Differential Privacy Timing Attacks"
+    },
+    "3719027.3765154": {
+      "sub_area": "Distributed Private Information Retrieval"
+    },
+    "3719027.3765158": {
+      "sub_area": "Browser Fingerprinting Detection"
+    },
+    "3719027.3765178": {
+      "sub_area": "Quantum Local Differential Privacy"
+    },
+    "3719027.3765103": {
+      "sub_area": "Membership Inference on RAG"
+    },
+    "3719027.3765105": {
+      "sub_area": "Medical LLM Privacy"
+    },
+    "3719027.3765110": {
+      "sub_area": "One-Sided Bounded Noise"
+    },
+    "3719027.3765113": {
+      "sub_area": "Meta Pixel PII Leakage"
+    },
+    "3719027.3765133": {
+      "sub_area": "Secure Mesh Messaging"
+    },
+    "3719027.3765139": {
+      "sub_area": "k-Anonymity Attacks"
+    },
+    "3719027.3744817": {
+      "sub_area": "EM Covert Channels"
+    },
+    "3719027.3744823": {
+      "sub_area": "GPU TEE Attacks"
+    },
+    "3719027.3765204": {
+      "sub_area": "Physical Attacks on TEE"
+    },
+    "3719027.3744837": {
+      "sub_area": "Optical Side-Channel Attacks"
+    },
+    "3719027.3744842": {
+      "sub_area": "Physical Adversarial Attacks"
+    },
+    "3719027.3744850": {
+      "sub_area": "VR Authentication"
+    },
+    "3719027.3765167": {
+      "sub_area": "CPU Fuzzing"
+    },
+    "3719027.3765171": {
+      "sub_area": "Automotive Voice Assistant Attacks"
+    },
+    "3719027.3765188": {
+      "sub_area": "Masked Post-Quantum Signatures"
+    },
+    "3719027.3765193": {
+      "sub_area": "Multi-Agent Sensor Fusion Security"
+    },
+    "3719027.3765021": {
+      "sub_area": "Rowhammer Mitigation"
+    },
+    "3719027.3765035": {
+      "sub_area": "Zigbee Device Fuzzing"
+    },
+    "3719027.3765061": {
+      "sub_area": "Cache Side-Channel Discovery"
+    },
+    "3719027.3765066": {
+      "sub_area": "Microarchitectural Leakage Detection"
+    },
+    "3719027.3765069": {
+      "sub_area": "Oblivious Map with HBM"
+    },
+    "3719027.3765086": {
+      "sub_area": "MCU Firmware Emulation"
+    },
+    "3719027.3765092": {
+      "sub_area": "Autonomous Driving Physical Attacks"
+    },
+    "3719027.3765093": {
+      "sub_area": "Pixel Stealing Side-Channel"
+    },
+    "3719027.3765109": {
+      "sub_area": "Handwriting Inference Attack"
+    },
+    "3719027.3765112": {
+      "sub_area": "Live Optical Signature Defense"
+    },
+    "3719027.3765129": {
+      "sub_area": "CPS Fuzz Testing"
+    },
+    "3719027.3765141": {
+      "sub_area": "RISC-V Architectural Vulnerability Detection"
+    },
+    "3719027.3744833": {
+      "sub_area": "Cache Side-Channel Attacks"
+    },
+    "3719027.3765209": {
+      "sub_area": "Chosen Plaintext Attack on SEV"
+    },
+    "3719027.3765227": {
+      "sub_area": "LiDAR Adversarial Defense"
+    },
+    "3719027.3765233": {
+      "sub_area": "SEV-SNP Vulnerability Attack"
+    },
+    "3719027.3744830": {
+      "sub_area": "Constant-Size Ring Signatures"
+    },
+    "3719027.3744852": {
+      "sub_area": "RANDAO Manipulation Attack"
+    },
+    "3719027.3744874": {
+      "sub_area": "Non-Interactive PoW Proofs"
+    },
+    "3719027.3744875": {
+      "sub_area": "Bitcoin Mining Strategy Analysis"
+    },
+    "3719027.3744879": {
+      "sub_area": "MEV and Frontrunning"
+    },
+    "3719027.3744885": {
+      "sub_area": "Cross-Chain Security"
+    },
+    "3719027.3765100": {
+      "sub_area": "Layer 2 Rollup Security"
+    },
+    "3719027.3765132": {
+      "sub_area": "Blockchain Sharding Security"
+    },
+    "3719027.3765182": {
+      "sub_area": "zk-SNARK Trusted Setup"
+    },
+    "3719027.3765187": {
+      "sub_area": "Rollup Data Availability"
+    },
+    "3719027.3765032": {
+      "sub_area": "Consensus Protocol Accountability"
+    },
+    "3719027.3765058": {
+      "sub_area": "Nakamoto Consensus Security"
+    },
+    "3719027.3765074": {
+      "sub_area": "Proof-of-Stake Committee Selection"
+    },
+    "3719027.3765077": {
+      "sub_area": "Restaking Network Security"
+    },
+    "3719027.3765082": {
+      "sub_area": "Blockchain Privacy Deanonymization"
+    },
+    "3719027.3765087": {
+      "sub_area": "Threshold Cryptography"
+    },
+    "3719027.3744822": {
+      "sub_area": "Web Accessibility Attacks"
+    },
+    "3719027.3744825": {
+      "sub_area": "Web Access Control Vulnerability Detection"
+    },
+    "3719027.3744829": {
+      "sub_area": "PDF Malware Detection"
+    },
+    "3719027.3744843": {
+      "sub_area": "Web Tracking Bypass"
+    },
+    "3719027.3744860": {
+      "sub_area": "Web Malware Forensics"
+    },
+    "3719027.3765207": {
+      "sub_area": "Android Malware Detection"
+    },
+    "3719027.3765136": {
+      "sub_area": "Software Supply Chain Security"
+    },
+    "3719027.3765195": {
+      "sub_area": "Web Authentication Security"
+    },
+    "3719027.3765199": {
+      "sub_area": "Authentication Bypass Vulnerability"
+    },
+    "3719027.3765202": {
+      "sub_area": "JavaScript Execution Analysis"
+    },
+    "3719027.3765051": {
+      "sub_area": "Web Archive Attacks"
+    },
+    "3719027.3765215": {
+      "sub_area": "In-app Browser Certificate Security"
+    },
+    "3719027.3765084": {
+      "sub_area": "Website Fingerprinting Defense"
+    },
+    "3719027.3765094": {
+      "sub_area": "Web Resource Integrity"
+    },
+    "3719027.3765117": {
+      "sub_area": "DOM-Based Attacks"
+    },
+    "3719027.3765119": {
+      "sub_area": "Security Header Analysis"
+    },
+    "3719027.3765201": {
+      "sub_area": "Cryptography Competition Usability"
+    },
+    "3719027.3765150": {
+      "sub_area": "Homomorphic Encryption for ML"
+    },
+    "3719027.3765220": {
+      "sub_area": "Byzantine Reliable Broadcast"
+    }
+  }
+}
